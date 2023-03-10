@@ -1,0 +1,1 @@
+[Tech tree](https://turanar.github.io/stellaris-tech-tree/vanilla/)
